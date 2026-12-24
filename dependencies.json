@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "DebugTools",
+    "URL": "https://github.com/ivsg-psu/Errata_Tutorials_DebugTools",
+    "Subfolders": ["Functions", "Data"]
+  },
+  {
+    "Name": "GetUserInputPath",
+    "URL": "https://github.com/ivsg-psu/PathPlanning_PathTools_GetUserInputPath",
+    "Subfolders": ["Functions", "Data"]
+  },
+  {
+    "Name": "PlotTire",
+    "URL": "https://github.com/ivsg-psu/VehicleSimulations_VehiclePlotting_PlotTire",
+    "Subfolders": ["Functions", "Data"]
+  }
+]
