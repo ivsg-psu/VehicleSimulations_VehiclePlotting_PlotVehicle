@@ -7,11 +7,11 @@
   {
     "Name": "GetUserInputPath",
     "URL": "https://github.com/ivsg-psu/PathPlanning_PathTools_GetUserInputPath",
-    "Subfolders": ["Functions", "Data"]
+    "Subfolders": ["Functions"]
   },
   {
     "Name": "PlotTire",
     "URL": "https://github.com/ivsg-psu/VehicleSimulations_VehiclePlotting_PlotTire",
-    "Subfolders": ["Functions", "Data"]
+    "Subfolders": ["Functions"]
   }
 ]
